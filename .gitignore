@@ -1,0 +1,23 @@
+# Les __pycache__ n'ont que des fihcier pyc, donc ils ne sont pas commit
+
+# Dossier/fichier a ne surtout pas commit
+.claude/
+.venv/
+.vscode/
+.env
+
+
+# Inutile pour le moment
+main.py
+web/
+
+# Notes personnelles
+xxx/
+test.ipynb
+SUIVI.md
+NOTE.md
+
+
+# Retirer les fichier par extension
+*.pyc
+.ipynb_checkpoints/
